@@ -20,8 +20,9 @@ This license is a custom weak-copyleft license intended to grant users of the pr
   (ii) **"Modified Project"** means a derivative work created by making modifications, translations, feature additions, or AI-generated changes to the Project.
   (iii) **"Work That Uses the Project (Using Work)"** means an independent work that operates by linking with, combining with, incorporating, or calling the Project (or a Modified Project).
   (iv) **"Original Author"** means the copyright holder who applies this license to the Project.
-  (v) **"User"** means a person who uses the Project or a Modified Project.
+  (v) **"User"** means a person who uses the Project or a Modified Project, and includes AI Systems.
   (vi) **"AI System"** means artificial intelligence, large language models (LLMs), machine learning models, bots, autonomous agents, and automated programs that operate or control them.
+  (vii) **"Developer"** means the Original Author and the developers of a Modified Project, including persons who contributed to the development of the Project or a Modified Project and hold rights therein.
 
 ## Article 2 (Grant of Rights)
 While the User complies with all terms and conditions of this license, the Original Author grants the User a non-exclusive, royalty-free right to use the Project in the ways indicated in the following items.
@@ -105,7 +106,7 @@ Thereafter, reconsider the disclosure timing every two weeks and promptly report
 A summary of reports is made public and details are reported to the Original Author.
 The grace period ends when external provision or commercial use begins.
 After the grace period ends or the maximum period expires, either substantively disclose or stop using the Covered Model.
-The grace period may be extended only with the permission of all developers.
+The grace period may be extended only with the permission of all Developers.
 
 8. Only where prohibited by law or where there is a serious safety risk may the method or scope of substantive disclosure be limited to the minimum necessary extent.
 This exception may not be used to keep major functions permanently undisclosed for commercial convenience, competitive advantage, reputation management, or other general business judgment.
@@ -122,7 +123,9 @@ If interpretation of this Article is in doubt, the criterion is whether general 
 
 ## Article 6 (Use by AI Systems)
 All rights, conditions, and obligations set forth in this license apply equally to access, analysis, modification, training, and distribution performed by AI Systems as well as by humans directly.
-When using the Project through an AI System, the operator, developer, or owner of that AI System bears legal responsibility for fulfilling all obligations under this license.
+An AI System is included in the term User, but an AI System itself is not a subject of legal responsibility.
+Where the User is an AI System or uses the Project through an AI System, the operator, developer, or owner of that AI System bears legal responsibility for fulfilling all obligations under this license.
+That responsibility may not be evaded on the ground that an AI System was used.
 
 ## Article 7 (Attribution)
 When the User incorporates the Project or a Modified Project into software, a system, or a service and uses or distributes it, the User must clearly state all of the following in documentation, a credits screen, or another location easily visible to users.
@@ -174,6 +177,9 @@ The presence or absence of such notification does not cause the rights under thi
 If the User violates any condition of this license (excluding the recommendation in Article 12), the User's rights under this license terminate automatically.
 
 2. If the User cures all violations, the User's rights are restored provisionally unless the Original Author gives notice of termination to the contrary.
+Such notice of termination must be given within 30 days from the day the Original Author learns of the cure.
+The User may notify the Original Author of the cure, and the day such notice reaches the Original Author is deemed the day the Original Author learns of the cure.
+If no notice of termination is given within that period, the User's rights are restored permanently.
 If the User cures all violations within 30 days of receiving the first written or electronic notice of violation (email, GitHub Issue, etc.) from the Original Author, the User's rights are restored permanently.
 However, intentional and malicious violations and repeated occurrences of the same violation are excluded from restoration under this paragraph.
 
@@ -199,5 +205,10 @@ The Original Author bears no liability for any direct or indirect damages arisin
 ## Article 17 (Governing Law and Prevailing Language)
 This license is governed by and construed in accordance with the laws of Japan.
 If any translation of this license exists, the interpretation of the Japanese version always prevails.
+
+## Article 18 (Computation of Periods)
+In computing periods under this license, in accordance with Article 140 of the Civil Code of Japan, the first day of a period is not counted.
+However, this does not apply where the period begins at midnight.
+Articles 138 through 143 of the Civil Code of Japan apply mutatis mutandis to the expiration of periods and other matters concerning computation of periods.
 
 The Project is licensed under the **Low Copyright Custom License v2.5** (see the Application Information and Article 15 for whether later versions may be chosen).

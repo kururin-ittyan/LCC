@@ -23,6 +23,7 @@ This license is a custom weak-copyleft license intended to grant users of the pr
   (v) **"User"** means a person who uses the Project or a Modified Project, and includes AI Systems.
   (vi) **"AI System"** means artificial intelligence, large language models (LLMs), machine learning models, bots, autonomous agents, and automated programs that operate or control them.
   (vii) **"Developer"** means the Original Author and the developers of a Modified Project, including persons who contributed to the development of the Project or a Modified Project and hold rights therein.
+  (viii) **"License Steward"** means kururin-ittyan, who established this license.
 
 ## Article 2 (Grant of Rights)
 While the User complies with all terms and conditions of this license, the Original Author grants the User a non-exclusive, royalty-free right to use the Project in the ways indicated in the following items.
@@ -192,9 +193,11 @@ If a court order, a patent infringement claim, or an agreement with a third part
 If no geographical restriction is stated in the Application Information, there is no restriction under this paragraph.
 
 ## Article 15 (Future Versions)
-The author of this license may publish revised versions of this license in the future.
+The License Steward may publish revised versions of this license in the future.
+Revised versions of this license are limited to those published by the License Steward.
+A document published by any person other than the License Steward is not a revised version of this license, regardless of its name or version designation.
 The Original Author must choose and state in the Application Information either "v2.5 or any later version" or "v2.5 only".
-If "v2.5 or any later version" is specified, the User may use and distribute the Project under v2.5 or any later version published by the author of this license.
+If "v2.5 or any later version" is specified, the User may use and distribute the Project under v2.5 or any later version published by the License Steward.
 If "v2.5 only" is specified, or if no applicable version is specified, only v2.5 applies.
 
 ## Article 16 (Disclaimer of Warranty and Exemption from Liability)

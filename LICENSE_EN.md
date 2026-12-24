@@ -115,7 +115,7 @@ This exception may not be used to keep major functions permanently undisclosed f
 9. A person who derives, distills, modifies, redistributes, or provides a Covered Model must carry forward the disclosure conditions of this Article to the derived model and similar models.
 The obligations of this Article may not be evaded through affiliates, contractors, redistributors, or other third parties.
 
-10. If this Article is violated, it must be cured within 14 days from receipt of notice of the violation.
+10. If this Article is violated, it must be cured within 14 days from the earlier of the day the Original Author becomes aware of the violation and the day the violation is made publicly knowable.
 If not cured within 14 days, use of the Covered Model and the Project must stop until cure is complete.
 For violations of this Article, this paragraph takes precedence over Article 13.
 
@@ -178,10 +178,9 @@ The presence or absence of such notification does not cause the rights under thi
 If the User violates any condition of this license (excluding the recommendation in Article 12), the User's rights under this license terminate automatically.
 
 2. If the User cures all violations, the User's rights are restored provisionally unless the Original Author gives notice of termination to the contrary.
-Such notice of termination must be given within 30 days from the day the Original Author learns of the cure.
-The User may notify the Original Author of the cure, and the day such notice reaches the Original Author is deemed the day the Original Author learns of the cure.
+Such notice of termination must be given within 30 days from the earlier of the day the Original Author becomes aware of the cure and the day the cure is made publicly knowable.
 If no notice of termination is given within that period, the User's rights are restored permanently.
-If the User cures all violations within 30 days of receiving the first written or electronic notice of violation (email, GitHub Issue, etc.) from the Original Author, the User's rights are restored permanently.
+If the User cures all violations within 30 days from the earlier of the day the Original Author becomes aware of the violation and the day the violation is made publicly knowable, the User's rights are restored permanently.
 However, intentional and malicious violations and repeated occurrences of the same violation are excluded from restoration under this paragraph.
 
 3. The rights of a third party who received a copy from the User in accordance with this license continue to exist as long as that party complies with the conditions of this license.
@@ -215,3 +214,8 @@ However, this does not apply where the period begins at midnight.
 Articles 138 through 143 of the Civil Code of Japan apply mutatis mutandis to the expiration of periods and other matters concerning computation of periods.
 
 The Project is licensed under the **Low Copyright Custom License v2.5** (see the Application Information and Article 15 for whether later versions may be chosen).
+
+## Article 19 (Severability)
+If any provision of this license is held invalid or unenforceable under applicable law, the remaining provisions continue in full effect.
+A provision held invalid or unenforceable is deemed replaced by a valid provision closest to the purpose of this license.
+However, such replacement must not impose on the User any new obligation not stated in this license.
